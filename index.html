@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peluangin | Temukan Peluangmu</title><script>
+  tailwind.config = { theme: { extend: { colors: { peluangin: { navy: '#183653', blue: '#3979d6', light: '#f2f7fd', ink: '#26384b' } } } } };
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">Peluang<span>in</span></a>
+    <button class="nav-toggle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="nav-links" aria-label="Navigasi utama">
+      <a href="index.html" class="active" aria-current="page">Beranda</a>
+      <a href="beasiswa.html">Beasiswa</a>
+      <a href="magang.html">Magang</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a href="kompetisi.html">Kompetisi</a>
+      <a href="seminar.html">Seminar</a>
+      <a href="exchange.html">Exchange</a>
+    </nav>
+    <form class="search-form" action="search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Cari peluang..." aria-label="Cari informasi peluang" required>
+      <button type="submit" aria-label="Cari" class="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2">⌕</button>
+    </form>
+  </div>
+</header>
+
+<main>
+<section class="hero"><div class="container hero-grid">
+ <div><div class="eyebrow">RUANG UNTUK SETIAP KESEMPATAN</div>
+ <h1>Jangan lewatkan <span>peluang besarmu.</span></h1>
+ <p>Peluangin membantu siswa dan mahasiswa menemukan informasi beasiswa, magang, volunteer, kompetisi, seminar, dan program pertukaran. Informasi disusun per kategori agar lebih mudah dicari dan ditelusuri ke sumber resminya.</p>
+ <div class="hero-actions"><a class="btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" href="#kategori">Jelajahi kategori →</a><a class="btn outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" href="#cara-kerja">Cara kerja Peluangin</a></div>
+ </div>
+ <aside class="hero-panel"><h3>Satu tempat untuk mulai melangkah.</h3>
+ <p>Bukan penyelenggara pendaftaran. Peluangin membantu menemukan informasi dan menghubungkanmu ke laman resmi program.</p>
+ <div class="panel-stat"><div><strong>6</strong><small>Kategori peluang</small></div><div><strong>Resmi</strong><small>Prioritas sumber informasi</small></div></div>
+ </aside>
+</div></section>
+<section class="section" id="kategori"><div class="container">
+ <div class="section-head"><div class="eyebrow">PILIH SESUAI KEBUTUHAN</div><h2>Kesempatan apa yang sedang kamu cari?</h2><p>Klik kategori untuk membuka halaman khusus yang berisi program, keterangan, tautan informasi atau pendaftaran, serta akun media sosial penyelenggara.</p></div>
+ <div class="category-grid">
+  <a class="category-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" href="beasiswa.html"><div class="category-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6"/></svg></div><h3>Beasiswa</h3><p>Bantuan pendidikan, beasiswa pemerintah, dan program pendanaan studi.</p><span class="arrow">Lihat informasi →</span></a>
+  <a class="category-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" href="magang.html"><div class="category-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg></div><h3>Magang</h3><p>Pengalaman kerja, magang mahasiswa, dan program pemagangan lulusan.</p><span class="arrow">Lihat informasi →</span></a>
+  <a class="category-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" href="volunteer.html"><div class="category-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 12 4-4 4 2 3-2 7 4-6 7-4-2-3 2-5-7Z"/><path d="m7 8 3-3 4 2 2-1 4 3"/></svg></div><h3>Volunteer</h3><p>Kegiatan sosial, relawan pendidikan, lingkungan, dan komunitas.</p><span class="arrow">Lihat informasi →</span></a>
+  <a class="category-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" href="kompetisi.html"><div class="category-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4ZM8 6H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4M12 13v5m-4 3h8m-6-3h4"/></svg></div><h3>Kompetisi</h3><p>Lomba akademik, inovasi, karya tulis, dan ajang prestasi.</p><span class="arrow">Lihat informasi →</span></a>
+  <a class="category-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" href="seminar.html"><div class="category-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21V5.5ZM4 17a2.5 2.5 0 0 1 2.5-2.5H20M8 7h8"/></svg></div><h3>Seminar & Workshop</h3><p>Webinar, pelatihan, diskusi, dan kegiatan peningkatan keterampilan.</p><span class="arrow">Lihat informasi →</span></a>
+  <a class="category-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" href="exchange.html"><div class="category-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></div><h3>Student Exchange</h3><p>Pertukaran mahasiswa, mobilitas akademik, dan pengalaman lintas kampus.</p><span class="arrow">Lihat informasi →</span></a>
+ </div>
+</div></section>
+<section class="section soft" id="cara-kerja"><div class="container">
+ <div class="section-head"><div class="eyebrow">TENTANG PELUANGIN</div><h2>Informasi lebih tertata, keputusan lebih terarah.</h2><p>Informasi peluang sering tersebar di banyak situs dan media sosial. Peluangin mengelompokkannya agar pengguna bisa membandingkan kesempatan dan melanjutkan ke sumber penyelenggara.</p></div>
+ <div class="cards">
+  <article class="card"><h3>01. Temukan</h3><p>Pilih kategori yang sesuai dengan tujuanmu, seperti beasiswa, magang, atau kegiatan sosial.</p></article>
+  <article class="card"><h3>02. Periksa</h3><p>Baca jenjang, syarat, status, dan catatan program. Jangan hanya melihat judul atau poster.</p></article>
+  <article class="card"><h3>03. Lanjutkan</h3><p>Buka situs penyelenggara untuk membaca panduan terbaru dan mengisi formulir jika pendaftaran tersedia.</p></article>
+  <article class="card"><h3>04. Verifikasi</h3><p>Pastikan tautan, akun media sosial, biaya, dan permintaan data pribadi berasal dari kanal yang benar.</p></article>
+ </div>
+ <div class="notice"><strong>Transparansi:</strong> status program di website ini tidak otomatis diperbarui. Setiap informasi perlu diperiksa kembali di laman penyelenggara sebelum pengguna mendaftar.</div>
+</div></section>
+</main>
+
+<footer>
+ <div class="container footer-wrap">
+  <div class="footer-brand">
+   <a class="brand" href="index.html">Peluang<span>in</span></a>
+   <p>Temukan Peluang, Kembangkan Potensimu.</p>
+  </div>
+  <div class="footer-help">
+   <strong>Butuh bantuan atau menemukan informasi yang keliru?</strong>
+   <p>Kunjungi Pusat Bantuan untuk membaca panduan dan melihat cara menyampaikan masukan.</p>
+   <a href="bantuan.html">Pusat Bantuan &amp; Masukan →</a>
+  </div>
+  <div class="footer-bottom">
+   <span>© 2026 Peluangin. Dibuat untuk mendukung pengembangan diri oleh Naila.</span>
+   <span>Pembaruan informasi: periksa kembali ke situs penyelenggara</span>
+  </div>
+ </div>
+</footer>
+
+<script src="nav.js"></script>
+</body></html>

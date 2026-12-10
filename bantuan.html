@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Pusat Bantuan | Peluangin</title><script>
+  tailwind.config = { theme: { extend: { colors: { peluangin: { navy: '#183653', blue: '#3979d6', light: '#f2f7fd', ink: '#26384b' } } } } };
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">Peluang<span>in</span></a>
+    <button class="nav-toggle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="nav-links" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="beasiswa.html">Beasiswa</a>
+      <a href="magang.html">Magang</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a href="kompetisi.html">Kompetisi</a>
+      <a href="seminar.html">Seminar</a>
+      <a href="exchange.html">Exchange</a>
+    </nav>
+    <form class="search-form" action="search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Cari peluang..." aria-label="Cari informasi peluang" required>
+      <button type="submit" aria-label="Cari" class="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2">⌕</button>
+    </form>
+  </div>
+</header>
+<section class="feedback-hero">
+ <div class="container feedback-hero-grid">
+  <div class="feedback-hero-copy">
+   <div class="breadcrumb"><a href="index.html">Beranda</a> / Pusat Bantuan</div>
+   <div class="eyebrow">PUSAT BANTUAN PELUANGIN</div>
+   <h1>Ada yang ingin kamu <span>sampaikan?</span></h1>
+   <p>Setiap saran dan laporan membantu kami menjaga informasi peluang tetap jelas, relevan, dan mudah digunakan.</p>
+   <a class="btn" href="#kirim-masukan">Sampaikan Masukan <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="feedback-hero-art">
+   <img src="feedback-illustration.svg" alt="Ilustrasi pesan dan bintang sebagai simbol masukan pengguna">
+   <div class="art-caption"><strong>Suaramu berarti.</strong><span>Bantu Peluangin menjadi lebih baik.</span></div>
+  </div>
+ </div>
+</section>
+<main class="section"><div class="container">
+ <div class="feedback-layout">
+ <aside class="feedback-aside">
+  <div class="aside-icon">✦</div>
+  <div class="eyebrow">BANTU KAMI BERTUMBUH</div>
+  <h2>Masukan kecil bisa membawa perubahan.</h2>
+  <p>Kalau kamu melaporkan informasi peluang, sertakan nama program dan bagian yang perlu diperiksa agar kami lebih mudah menindaklanjutinya.</p>
+  <ul>
+   <li><span>✓</span> Tulis masukan dengan jelas</li>
+   <li><span>✓</span> Sertakan nama program jika ada</li>
+   <li><span>✓</span> Hindari data pribadi yang sensitif</li>
+  </ul>
+  <div class="aside-decoration">Peluangin<span>.</span></div>
+ </aside>
+ <section class="feedback-section" id="kirim-masukan">
+  <div class="feedback-heading">
+   <div class="eyebrow">FORMULIR MASUKAN</div>
+   <h2>Ceritakan pengalamanmu</h2>
+   <p>Isi formulir berikut jika kamu menemukan informasi yang kurang tepat, tautan bermasalah, atau punya saran untuk Peluangin.</p>
+  </div>
+  <form id="feedbackForm" class="feedback-form">
+   <div class="form-row">
+    <label>Nama lengkap <span>*</span><input type="text" name="nama" autocomplete="name" placeholder="Masukkan nama kamu" required maxlength="100"></label>
+    <label>Email (opsional)<input type="email" name="email" autocomplete="email" placeholder="nama@email.com" maxlength="150"></label>
+   </div>
+   <div class="form-row">
+    <label>Jenis masukan <span>*</span>
+     <select name="jenis_masukan" required>
+      <option value="">Pilih jenis masukan</option>
+      <option>Informasi peluang kurang tepat</option>
+      <option>Tautan atau pendaftaran bermasalah</option>
+      <option>Tampilan atau fitur website</option>
+      <option>Saran dan apresiasi</option>
+      <option>Lainnya</option>
+     </select>
+    </label>
+    <label>Nama program (jika ada)<input type="text" name="nama_program" placeholder="Contoh: Beasiswa ..." maxlength="150"></label>
+   </div>
+   <fieldset class="rating-field">
+    <legend>Bagaimana penilaianmu terhadap website Peluangin? <span>*</span></legend>
+    <div class="rating-options">
+     <label><input type="radio" name="rating" value="1" required><span>★</span><small>1</small></label>
+     <label><input type="radio" name="rating" value="2"><span>★</span><small>2</small></label>
+     <label><input type="radio" name="rating" value="3"><span>★</span><small>3</small></label>
+     <label><input type="radio" name="rating" value="4"><span>★</span><small>4</small></label>
+     <label><input type="radio" name="rating" value="5"><span>★</span><small>5</small></label>
+    </div>
+   </fieldset>
+   <label class="full-label">Keluhan, saran, atau pendapat <span>*</span>
+    <textarea name="pesan" rows="5" placeholder="Tuliskan masukanmu secara jelas dan sopan..." required maxlength="3000"></textarea>
+   </label>
+   <label class="consent-label"><input type="checkbox" name="persetujuan" value="Setuju" required> Saya setuju masukan ini dikirim kepada pengelola Peluangin untuk keperluan evaluasi website.</label>
+   <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <button class="btn submit-feedback focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" type="submit" id="sendFeedback">Kirim Masukan</button>
+   <p class="form-note">Jangan cantumkan kata sandi, nomor identitas, atau informasi pribadi yang sensitif. Masukan dikirim ke pengelola melalui layanan formulir pihak ketiga.</p>
+   <p class="form-error" id="formError" role="alert" aria-live="polite" hidden>Masukan belum berhasil dikirim.</p>
+  </form>
+ </section>
+ </div>
+ </div>
+ <div class="success-modal" id="successModal" aria-hidden="true">
+  <div class="success-dialog" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+   <div class="success-icon">✓</div>
+   <h2 id="successTitle">Terima kasih sudah berbagi!</h2>
+   <p>Terima kasih telah menyampaikan pendapat dan mempercayai Peluangin. Setiap masukan sangat berarti bagi kami. Mohon maaf apabila masih ada informasi atau fitur yang kurang tepat. Kami akan meninjau masukan ini dan menjadikannya bahan evaluasi untuk perbaikan ke depannya.</p>
+   <button type="button" class="btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2" id="closeSuccess">Kembali ke Peluangin</button>
+  </div>
+ </div>
+</div></main>
+<footer>
+ <div class="container footer-wrap">
+  <div class="footer-brand">
+   <a class="brand" href="index.html">Peluang<span>in</span></a>
+   <p>Temukan Peluang, Kembangkan Potensimu.</p>
+  </div>
+  <div class="footer-help">
+   <strong>Butuh bantuan atau menemukan informasi yang keliru?</strong>
+   <p>Kunjungi Pusat Bantuan untuk membaca panduan dan melihat cara menyampaikan masukan.</p>
+   <a href="bantuan.html">Pusat Bantuan &amp; Masukan →</a>
+  </div>
+  <div class="footer-bottom">
+   <span>© 2026 Peluangin. Dibuat untuk mendukung pengembangan diri oleh Naila.</span>
+   <span>Informasi terakhir diperiksa: 11 Desember 2026</span>
+  </div>
+ </div>
+</footer><script src="feedback.js"></script><script src="nav.js"></script>
+</body></html>

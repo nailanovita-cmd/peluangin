@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Pencarian | Peluangin</title><script>
+  tailwind.config = { theme: { extend: { colors: { peluangin: { navy: '#183653', blue: '#3979d6', light: '#f2f7fd', ink: '#26384b' } } } } };
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">Peluang<span>in</span></a>
+    <button class="nav-toggle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="nav-links" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="beasiswa.html">Beasiswa</a>
+      <a href="magang.html">Magang</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a href="kompetisi.html">Kompetisi</a>
+      <a href="seminar.html">Seminar</a>
+      <a href="exchange.html">Exchange</a>
+    </nav>
+    <form class="search-form" action="search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Cari peluang..." aria-label="Cari informasi peluang" required>
+      <button type="submit" aria-label="Cari" class="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-peluangin-blue focus-visible:ring-offset-2">⌕</button>
+    </form>
+  </div>
+</header>
+<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="index.html">Beranda</a> / Pencarian</div><div class="eyebrow">TEMUKAN KESEMPATAN</div><h1>Hasil Pencarian</h1><p>Cari nama program, kategori, jenjang, atau kata kunci yang sesuai dengan kebutuhanmu.</p></div></section>
+<main class="section"><div class="container"><div class="section-head"><h2 id="search-title">Sedang mencari...</h2><p id="search-desc">Hasil pencarian akan ditampilkan di bawah ini.</p></div><div id="search-results" class="search-results"></div></div></main>
+<footer>
+ <div class="container footer-wrap">
+  <div class="footer-brand">
+   <a class="brand" href="index.html">Peluang<span>in</span></a>
+   <p>Temukan Peluang, Kembangkan Potensimu.</p>
+  </div>
+  <div class="footer-help">
+   <strong>Butuh bantuan atau menemukan informasi yang keliru?</strong>
+   <p>Kunjungi Pusat Bantuan untuk membaca panduan dan melihat cara menyampaikan masukan.</p>
+   <a href="bantuan.html">Pusat Bantuan &amp; Masukan →</a>
+  </div>
+  <div class="footer-bottom">
+   <span>© 2026 Peluangin. Dibuat untuk mendukung pengembangan diri oleh Naila.</span>
+   <span>Informasi terakhir diperiksa: 11 Desember 2026</span>
+  </div>
+ </div>
+</footer><script src="search.js"></script><script src="nav.js"></script>
+</body></html>
