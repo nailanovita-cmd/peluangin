@@ -250,3 +250,63 @@ footer {
   .container { width: calc(100% - 24px); }
   .hero h1 { font-size: 30px; line-height: 1.45; }
 }
+
+/* Tambahan kerapian mobile seluruh halaman Peluangin */
+@media (max-width: 700px) {
+  .container {
+    width: 100%;
+    padding-inline: 20px;
+  }
+
+  .hero-grid,
+  .category-grid,
+  .cards,
+  .search-results,
+  .help-grid,
+  .feedback-layout {
+    gap: 18px;
+  }
+
+  .hero-panel,
+  .notice,
+  .help-card,
+  .result-card,
+  .info-box,
+  .social-strip {
+    padding: 20px;
+  }
+
+  .hero-actions {
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  .card h3,
+  .category-card h3,
+  .help-card h3,
+  .result-card h3 {
+    margin-bottom: 8px;
+  }
+
+  .card p,
+  .category-card p,
+  .help-card p,
+  .result-card p {
+    line-height: 1.65;
+  }
+}
+
+@media (max-width: 390px) {
+  .container {
+    padding-inline: 16px;
+  }
+
+  .hero-panel,
+  .notice,
+  .help-card,
+  .result-card,
+  .info-box,
+  .social-strip {
+    padding: 18px;
+  }
+}
